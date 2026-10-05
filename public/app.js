@@ -267,7 +267,7 @@ function setFormStatus(message) {
 }
 
 function getQuoteForm() {
-  return $("#quoteForm");
+  return document.querySelector("form");
 }
 
 function validateQuoteForm(form) {
