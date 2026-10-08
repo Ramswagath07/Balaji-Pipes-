@@ -1908,3 +1908,547 @@ button{cursor:pointer}
   }
 
 }
+
+/* ==========================================================
+   SRI BALAJI — SIGNATURE LUXURY SMART QUOTE
+   ========================================================== */
+
+.smart-requirement-builder{
+  position:relative;
+  overflow:hidden;
+  margin:42px 0;
+  padding:34px;
+  border:1px solid rgba(205,171,104,.28);
+  border-radius:32px;
+  background:
+    radial-gradient(circle at 90% 0%,rgba(205,171,104,.18),transparent 25%),
+    radial-gradient(circle at 0% 100%,rgba(19,72,108,.16),transparent 30%),
+    linear-gradient(135deg,#071d32 0%,#0b2f4d 48%,#09243c 100%);
+  box-shadow:
+    0 35px 90px rgba(4,25,43,.28),
+    inset 0 1px 0 rgba(255,255,255,.10);
+}
+
+.smart-requirement-builder::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:
+    linear-gradient(
+      115deg,
+      transparent 0%,
+      rgba(255,255,255,.035) 48%,
+      transparent 52%
+    );
+}
+
+.smart-requirement-builder::after{
+  content:"";
+  position:absolute;
+  top:0;
+  left:7%;
+  right:7%;
+  height:1px;
+  background:linear-gradient(
+    90deg,
+    transparent,
+    #d2aa68,
+    transparent
+  );
+}
+
+
+/* ==========================================================
+   HEADER
+   ========================================================== */
+
+.smart-builder-heading{
+  position:relative;
+  z-index:1;
+  margin-bottom:28px;
+  padding:4px 4px 24px;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+
+.smart-eyebrow{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:10px;
+  color:#d5b273;
+  font-size:9px;
+  font-weight:900;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+}
+
+.smart-eyebrow::before{
+  content:"";
+  width:28px;
+  height:1px;
+  background:#d5b273;
+}
+
+.smart-builder-heading h3{
+  margin:0 0 8px;
+  color:#fff;
+  font-size:30px;
+  font-weight:800;
+  line-height:1.12;
+  letter-spacing:-.035em;
+}
+
+.smart-builder-heading p{
+  max-width:650px;
+  margin:0;
+  color:rgba(255,255,255,.62);
+  font-size:13px;
+  line-height:1.7;
+}
+
+
+/* ==========================================================
+   MAIN PANELS
+   ========================================================== */
+
+.smart-builder-grid{
+  position:relative;
+  z-index:1;
+  display:grid;
+  grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
+  gap:18px;
+}
+
+.smart-finder-panel,
+.requirement-list-panel{
+  position:relative;
+  min-width:0;
+  padding:25px;
+  border:1px solid rgba(255,255,255,.13);
+  border-radius:22px;
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255,255,255,.105),
+      rgba(255,255,255,.055)
+    );
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.07),
+    0 16px 35px rgba(0,0,0,.12);
+  backdrop-filter:blur(14px);
+}
+
+
+/* LEFT PANEL GOLD EDGE */
+
+.smart-finder-panel::before{
+  content:"01";
+  position:absolute;
+  top:18px;
+  right:20px;
+  color:rgba(213,178,115,.22);
+  font-size:30px;
+  font-weight:900;
+  letter-spacing:-.06em;
+}
+
+
+/* RIGHT PANEL */
+
+.requirement-list-panel::before{
+  content:"02";
+  position:absolute;
+  top:18px;
+  right:20px;
+  color:rgba(213,178,115,.22);
+  font-size:30px;
+  font-weight:900;
+  letter-spacing:-.06em;
+}
+
+
+/* ==========================================================
+   LABELS
+   ========================================================== */
+
+.smart-label{
+  position:relative;
+  z-index:1;
+  display:block;
+  margin-bottom:9px;
+  color:rgba(255,255,255,.92);
+  font-size:11px;
+  font-weight:850;
+  letter-spacing:.02em;
+}
+
+.smart-label-row{
+  position:relative;
+  z-index:1;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin-top:25px;
+  margin-bottom:12px;
+}
+
+.smart-label-row .smart-label{
+  margin:0;
+}
+
+.smart-hint{
+  color:#d5b273;
+  font-size:9px;
+  font-weight:800;
+  letter-spacing:.04em;
+}
+
+
+/* ==========================================================
+   CATEGORY
+   ========================================================== */
+
+.smart-category{
+  position:relative;
+  z-index:1;
+  width:100%;
+  min-height:49px;
+  padding:0 15px;
+  border:1px solid rgba(255,255,255,.17);
+  border-radius:13px;
+  outline:none;
+  background:rgba(255,255,255,.96);
+  color:#0b304d;
+  font-size:12px;
+  font-weight:750;
+  cursor:pointer;
+  box-shadow:0 7px 18px rgba(0,0,0,.10);
+}
+
+.smart-category:focus{
+  border-color:#d5b273;
+  box-shadow:
+    0 0 0 3px rgba(213,178,115,.15),
+    0 8px 20px rgba(0,0,0,.14);
+}
+
+
+/* ==========================================================
+   PRODUCT CHOICES
+   ========================================================== */
+
+.smart-product-choices{
+  display:flex;
+  flex-wrap:wrap;
+  gap:9px;
+}
+
+.smart-product-choice{
+  min-height:38px;
+  padding:8px 14px;
+  border:1px solid rgba(255,255,255,.18);
+  border-radius:999px;
+  background:rgba(255,255,255,.075);
+  color:rgba(255,255,255,.88);
+  font-size:10px;
+  font-weight:750;
+  cursor:pointer;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.06);
+  transition:
+    transform .25s ease,
+    background .25s ease,
+    border-color .25s ease,
+    box-shadow .25s ease;
+}
+
+.smart-product-choice:hover{
+  transform:translateY(-2px);
+  border-color:#d5b273;
+  background:linear-gradient(
+    135deg,
+    rgba(213,178,115,.24),
+    rgba(255,255,255,.10)
+  );
+  color:#fff;
+  box-shadow:
+    0 8px 20px rgba(0,0,0,.18),
+    0 0 18px rgba(213,178,115,.08);
+}
+
+
+/* ==========================================================
+   CUSTOM REQUIREMENT
+   ========================================================== */
+
+.smart-custom-row{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 66px 72px auto;
+  gap:8px;
+  margin-top:17px;
+}
+
+.smart-custom-row input{
+  min-width:0;
+  height:42px;
+  padding:0 11px;
+  border:1px solid rgba(255,255,255,.15);
+  border-radius:10px;
+  outline:none;
+  background:rgba(255,255,255,.94);
+  color:#173d5b;
+  font-size:11px;
+}
+
+.smart-custom-row input:focus{
+  border-color:#d5b273;
+  box-shadow:0 0 0 3px rgba(213,178,115,.13);
+}
+
+.smart-custom-row button{
+  min-height:42px;
+  padding:0 15px;
+  border:1px solid #d5b273;
+  border-radius:10px;
+  background:linear-gradient(135deg,#d5b273,#b7893e);
+  color:#102b42;
+  font-size:10px;
+  font-weight:900;
+  cursor:pointer;
+  box-shadow:0 7px 17px rgba(0,0,0,.18);
+  transition:.25s ease;
+}
+
+.smart-custom-row button:hover{
+  transform:translateY(-2px);
+  box-shadow:
+    0 10px 22px rgba(0,0,0,.24),
+    0 0 16px rgba(213,178,115,.15);
+}
+
+
+/* ==========================================================
+   NOT SURE
+   ========================================================== */
+
+.smart-not-sure{
+  display:block;
+  width:100%;
+  margin-top:17px;
+  padding:14px 15px;
+  border:1px dashed rgba(213,178,115,.48);
+  border-radius:12px;
+  background:rgba(213,178,115,.06);
+  color:rgba(255,255,255,.70);
+  font-size:10px;
+  font-weight:700;
+  line-height:1.5;
+  cursor:pointer;
+  transition:.25s ease;
+}
+
+.smart-not-sure:hover{
+  border-color:#d5b273;
+  background:rgba(213,178,115,.12);
+  color:#fff;
+}
+
+
+/* ==========================================================
+   REQUIREMENT HEADER
+   ========================================================== */
+
+.requirement-list-header{
+  position:relative;
+  z-index:1;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  margin-bottom:13px;
+  padding-bottom:13px;
+  border-bottom:1px solid rgba(255,255,255,.10);
+}
+
+.requirement-list-header .smart-label{
+  margin:0;
+}
+
+.requirement-count{
+  color:#d5b273;
+  font-size:9px;
+  font-weight:850;
+}
+
+.requirement-clear{
+  border:0;
+  background:none;
+  color:rgba(255,255,255,.46);
+  font-size:9px;
+  font-weight:700;
+  cursor:pointer;
+}
+
+.requirement-clear:hover{
+  color:#d5b273;
+}
+
+
+/* ==========================================================
+   REQUIREMENT CARDS
+   ========================================================== */
+
+.requirement-items{
+  min-height:290px;
+  padding:2px;
+}
+
+.requirement-item{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:center;
+  gap:12px;
+  margin-bottom:9px;
+  padding:14px;
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:14px;
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255,255,255,.10),
+      rgba(255,255,255,.045)
+    );
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.05),
+    0 6px 18px rgba(0,0,0,.10);
+  transition:.25s ease;
+}
+
+.requirement-item:hover{
+  border-color:rgba(213,178,115,.42);
+  transform:translateY(-2px);
+  box-shadow:
+    0 10px 25px rgba(0,0,0,.16);
+}
+
+.requirement-item-main{
+  min-width:0;
+}
+
+.requirement-item-main strong{
+  display:block;
+  color:#fff;
+  font-size:11px;
+  font-weight:850;
+  line-height:1.45;
+}
+
+.requirement-item-main span{
+  display:block;
+  margin-top:4px;
+  color:rgba(255,255,255,.48);
+  font-size:9px;
+}
+
+
+/* REMOVE */
+
+.requirement-remove{
+  position:static !important;
+  padding:6px 10px;
+  border:1px solid rgba(255,255,255,.13);
+  border-radius:8px;
+  background:rgba(255,255,255,.06);
+  color:rgba(255,255,255,.58);
+  font-size:8px;
+  font-weight:800;
+  white-space:nowrap;
+  cursor:pointer;
+}
+
+.requirement-remove:hover{
+  border-color:#d09a54;
+  background:rgba(180,110,70,.12);
+  color:#e7b477;
+}
+
+
+/* ==========================================================
+   EMPTY STATE
+   ========================================================== */
+
+.requirement-empty{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:230px;
+  padding:30px;
+  color:rgba(255,255,255,.38);
+  font-size:10px;
+  line-height:1.7;
+  text-align:center;
+}
+
+
+/* ==========================================================
+   TIP
+   ========================================================== */
+
+.requirement-tip{
+  margin-top:13px;
+  padding:12px 2px 0;
+  border-top:1px solid rgba(255,255,255,.09);
+  color:rgba(255,255,255,.38);
+  font-size:9px;
+  line-height:1.6;
+}
+
+
+/* ==========================================================
+   RESPONSIVE
+   ========================================================== */
+
+@media(max-width:900px){
+
+  .smart-requirement-builder{
+    padding:24px;
+  }
+
+  .smart-builder-grid{
+    grid-template-columns:1fr;
+  }
+
+}
+
+@media(max-width:600px){
+
+  .smart-requirement-builder{
+    margin:25px 0;
+    padding:18px;
+    border-radius:24px;
+  }
+
+  .smart-builder-heading h3{
+    font-size:23px;
+  }
+
+  .smart-finder-panel,
+  .requirement-list-panel{
+    padding:18px;
+  }
+
+  .smart-custom-row{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .smart-custom-row input:first-child{
+    grid-column:1 / -1;
+  }
+
+  .smart-custom-row button{
+    grid-column:1 / -1;
+  }
+
+}
