@@ -27,64 +27,15 @@
   ],
 
   products: [
-    {
-      key: "plumbing",
-      name: "Plumbing",
-      ta: "குழாய் மற்றும் பிளம்பிங்",
-      image: "/images/plumbing.png",
-      description: "Pipes, fittings, valves and plumbing essentials for residential and commercial work."
-    },
-    {
-      key: "electrical",
-      name: "Electrical",
-      ta: "மின் சாதனங்கள்",
-      image: "/images/electrical.png",
-      description: "Electrical essentials for new installations, repairs and everyday requirements."
-    },
-    {
-      key: "lighting",
-      name: "Lighting",
-      ta: "விளக்குகள்",
-      image: "/images/lighting.png",
-      description: "Lighting products for homes, shops, offices and other spaces."
-    },
-    {
-      key: "fans",
-      name: "Fans",
-      ta: "மின்விசிறிகள்",
-      image: "/images/fans.png",
-      description: "Fans and ventilation solutions for residential and commercial spaces."
-    },
-    {
-      key: "bath-fittings",
-      name: "Bath Fittings",
-      ta: "குளியலறை பொருத்துதல்கள்",
-      image: "/images/bath-fittings.png",
-      description: "Bath and sanitary fittings for practical and attractive installations."
-    },
-    {
-      key: "switches",
-      name: "Switches & Accessories",
-      ta: "சுவிட்சுகள் மற்றும் உபகரணங்கள்",
-      image: "/images/switches.png",
-      description: "Switches, sockets and electrical accessories for installations and upgrades."
-    },
-    {
-      key: "wires-cables",
-      name: "Wires & Cables",
-      ta: "கம்பிகள் மற்றும் கேபிள்கள்",
-      image: "/images/wires-cables.png",
-      description: "Wires and cables for residential, commercial and electrical projects."
-    },
-    {
-      key: "motors-pumps",
-      name: "Motors & Pumps",
-      ta: "மோட்டார்கள் மற்றும் பம்புகள்",
-      image: "/images/motors-pumps.png",
-      description: "Motors and pumps for water movement and related applications."
-    }
+    { key:"motors-pumps", name:"Motors & Pumps", ta:"மோட்டார்கள் மற்றும் பம்புகள்", image:"/images/motors-pumps.png", description:"Motors and pumps for water movement and related applications." },
+    { key:"plumbing", name:"Plumbing", ta:"குழாய் மற்றும் பிளம்பிங்", image:"/images/plumbing.png", description:"Pipes, fittings, valves and plumbing essentials for residential and commercial work." },
+    { key:"bath-fittings", name:"Bath Fittings", ta:"குளியலறை பொருத்துதல்கள்", image:"/images/bath-fittings.png", description:"Bath and sanitary fittings for practical and attractive installations." },
+    { key:"electrical", name:"Electrical", ta:"மின் சாதனங்கள்", image:"/images/electrical.png", description:"Electrical essentials for new installations, repairs and everyday requirements." },
+    { key:"wires-cables", name:"Wires & Cables", ta:"கம்பிகள் மற்றும் கேபிள்கள்", image:"/images/wires-cables.png", description:"Wires and cables for residential, commercial and electrical projects." },
+    { key:"switches", name:"Switches & Accessories", ta:"சுவிட்சுகள் மற்றும் உபகரணங்கள்", image:"/images/switches.png", description:"Switches, sockets and electrical accessories for installations and upgrades." },
+    { key:"fans", name:"Fans", ta:"மின்விசிறிகள்", image:"/images/fans.png", description:"Fans and ventilation solutions for residential and commercial spaces." },
+    { key:"lighting", name:"Lighting", ta:"விளக்குகள்", image:"/images/lighting.png", description:"Lighting products for homes, shops, offices and other spaces." }
   ],
-
   clients: [
     "Ramco Cements",
     "Ramco Mills",
@@ -265,3 +216,8 @@
     }
   }
 };
+
+
+
+
+
