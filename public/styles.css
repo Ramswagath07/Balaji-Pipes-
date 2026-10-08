@@ -2452,3 +2452,484 @@ button{cursor:pointer}
   }
 
 }
+
+/* ==========================================================
+   SRI BALAJI — FINAL SIGNATURE SMART QUOTE
+   LIGHT LUXURY / SHOWROOM EDITION
+   ========================================================== */
+
+.smart-requirement-builder{
+  position:relative;
+  overflow:hidden;
+  margin:38px 0;
+  padding:32px;
+  border:1px solid rgba(10,46,75,.11);
+  border-radius:28px;
+  background:
+    linear-gradient(145deg,#ffffff 0%,#f9fbfc 100%);
+  box-shadow:
+    0 24px 65px rgba(8,43,70,.10),
+    0 3px 10px rgba(8,43,70,.04);
+}
+
+/* elegant gold hairline */
+.smart-requirement-builder::after{
+  content:"";
+  position:absolute;
+  top:0;
+  left:8%;
+  right:8%;
+  height:2px;
+  background:linear-gradient(
+    90deg,
+    transparent,
+    #c7a15c 25%,
+    #d6b878 50%,
+    #c7a15c 75%,
+    transparent
+  );
+}
+
+
+/* REMOVE THE BAD FLOATING 01 / 02 */
+
+.smart-finder-panel::before,
+.requirement-list-panel::before{
+  content:none !important;
+}
+
+
+/* ==========================================================
+   HEADER
+   ========================================================== */
+
+.smart-builder-heading{
+  position:relative;
+  margin-bottom:26px;
+  padding:3px 4px 22px;
+  border-bottom:1px solid #e6ebef;
+}
+
+.smart-eyebrow{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  margin-bottom:9px;
+  color:#a77b35;
+  font-size:9px;
+  font-weight:900;
+  letter-spacing:.20em;
+  text-transform:uppercase;
+}
+
+.smart-eyebrow::before{
+  content:"";
+  width:24px;
+  height:1px;
+  background:#c39a51;
+}
+
+.smart-builder-heading h3{
+  margin:0 0 8px;
+  color:#092e50 !important;
+  font-size:28px;
+  font-weight:850;
+  line-height:1.15;
+  letter-spacing:-.035em;
+}
+
+.smart-builder-heading p{
+  max-width:650px;
+  margin:0;
+  color:#657888 !important;
+  font-size:12px;
+  line-height:1.7;
+}
+
+
+/* ==========================================================
+   PANELS
+   ========================================================== */
+
+.smart-builder-grid{
+  display:grid;
+  grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+  gap:18px;
+}
+
+.smart-finder-panel,
+.requirement-list-panel{
+  position:relative;
+  min-width:0;
+  padding:23px;
+  border:1px solid #e0e7ec;
+  border-radius:20px;
+  background:#ffffff !important;
+  box-shadow:
+    0 9px 28px rgba(8,43,70,.055);
+}
+
+
+/* ==========================================================
+   LABELS
+   ========================================================== */
+
+.smart-label{
+  display:block;
+  margin-bottom:8px;
+  color:#123957 !important;
+  font-size:11px;
+  font-weight:850;
+}
+
+.smart-label-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin-top:22px;
+  margin-bottom:10px;
+}
+
+.smart-label-row .smart-label{
+  margin:0;
+}
+
+.smart-hint{
+  color:#ad823f !important;
+  font-size:9px;
+  font-weight:800;
+}
+
+
+/* ==========================================================
+   CATEGORY
+   ========================================================== */
+
+.smart-category{
+  width:100%;
+  min-height:45px;
+  padding:0 14px;
+  border:1px solid #d5e0e7;
+  border-radius:11px;
+  background:#fff;
+  color:#173d5b;
+  font-size:12px;
+  font-weight:700;
+  outline:none;
+  cursor:pointer;
+  box-shadow:0 2px 5px rgba(8,43,70,.025);
+  transition:.2s ease;
+}
+
+.smart-category:hover,
+.smart-category:focus{
+  border-color:#b89455;
+  box-shadow:0 0 0 3px rgba(184,148,85,.09);
+}
+
+
+/* ==========================================================
+   PRODUCT PILLS
+   ========================================================== */
+
+.smart-product-choices{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+
+.smart-product-choice{
+  min-height:36px;
+  padding:8px 13px;
+  border:1px solid #d7e1e7;
+  border-radius:999px;
+  background:#fff;
+  color:#244760;
+  font-size:10px;
+  font-weight:750;
+  cursor:pointer;
+  box-shadow:0 2px 5px rgba(8,43,70,.025);
+  transition:
+    transform .2s ease,
+    border-color .2s ease,
+    background .2s ease,
+    color .2s ease,
+    box-shadow .2s ease;
+}
+
+.smart-product-choice:hover{
+  transform:translateY(-2px);
+  border-color:#b99658;
+  background:#fffaf1;
+  color:#092e50;
+  box-shadow:0 7px 16px rgba(8,43,70,.07);
+}
+
+
+/* ==========================================================
+   QUANTITY / ADD
+   ========================================================== */
+
+.smart-custom-row{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 62px 70px auto;
+  gap:7px;
+  margin-top:15px;
+}
+
+.smart-custom-row input{
+  min-width:0;
+  height:39px;
+  padding:0 10px;
+  border:1px solid #d5e0e7;
+  border-radius:9px;
+  background:#fff;
+  color:#173d5b;
+  font-size:11px;
+  outline:none;
+}
+
+.smart-custom-row input:focus{
+  border-color:#b89455;
+  box-shadow:0 0 0 3px rgba(184,148,85,.08);
+}
+
+.smart-custom-row button{
+  min-height:39px;
+  padding:0 13px;
+  border:1px solid #092e50;
+  border-radius:9px;
+  background:#092e50;
+  color:#fff;
+  font-size:10px;
+  font-weight:850;
+  cursor:pointer;
+  transition:.2s ease;
+}
+
+.smart-custom-row button:hover{
+  background:#123f61;
+  transform:translateY(-1px);
+}
+
+
+/* ==========================================================
+   "I DON'T KNOW" OPTION
+   ========================================================== */
+
+.smart-not-sure{
+  display:block;
+  width:100%;
+  margin-top:14px;
+  padding:13px 14px;
+  border:1px dashed #c4d0d8;
+  border-radius:11px;
+  background:#fafcfd;
+  color:#526b7d;
+  font-size:10px;
+  font-weight:700;
+  line-height:1.5;
+  cursor:pointer;
+  transition:.2s ease;
+}
+
+.smart-not-sure:hover{
+  border-color:#b99658;
+  background:#fffaf2;
+  color:#173d5b;
+}
+
+
+/* ==========================================================
+   MY REQUIREMENT HEADER
+   ========================================================== */
+
+.requirement-list-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  margin-bottom:12px;
+  padding-bottom:13px;
+  border-bottom:1px solid #e8edf0;
+}
+
+.requirement-list-header .smart-label{
+  margin:0;
+}
+
+.requirement-count{
+  color:#a77b35 !important;
+  font-size:9px;
+  font-weight:850;
+}
+
+.requirement-clear{
+  border:0;
+  background:none;
+  color:#82929d;
+  font-size:9px;
+  font-weight:750;
+  cursor:pointer;
+}
+
+.requirement-clear:hover{
+  color:#092e50;
+}
+
+
+/* ==========================================================
+   REQUIREMENT CARDS
+   ========================================================== */
+
+.requirement-items{
+  min-height:275px;
+  padding:2px;
+}
+
+.requirement-item{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:center;
+  gap:12px;
+  margin-bottom:9px;
+  padding:13px 14px;
+  border:1px solid #e0e7ec;
+  border-radius:13px;
+  background:
+    linear-gradient(135deg,#ffffff,#fbfcfd);
+  box-shadow:
+    0 4px 13px rgba(8,43,70,.045);
+  transition:
+    transform .2s ease,
+    border-color .2s ease,
+    box-shadow .2s ease;
+}
+
+.requirement-item:hover{
+  transform:translateY(-2px);
+  border-color:#cdb47f;
+  box-shadow:0 9px 22px rgba(8,43,70,.075);
+}
+
+.requirement-item-main{
+  min-width:0;
+}
+
+.requirement-item-main strong{
+  display:block;
+  color:#173d5b !important;
+  font-size:11px;
+  font-weight:850;
+  line-height:1.4;
+}
+
+.requirement-item-main span{
+  display:block;
+  margin-top:4px;
+  color:#91a0aa !important;
+  font-size:9px;
+}
+
+
+/* REMOVE BUTTON */
+
+.requirement-remove{
+  position:static !important;
+  padding:6px 10px;
+  border:1px solid #dce4e9;
+  border-radius:8px;
+  background:#fff;
+  color:#738591;
+  font-size:8px;
+  font-weight:800;
+  white-space:nowrap;
+  cursor:pointer;
+  transition:.2s ease;
+}
+
+.requirement-remove:hover{
+  border-color:#c79e59;
+  background:#fffaf1;
+  color:#8c6429;
+}
+
+
+/* ==========================================================
+   EMPTY STATE
+   ========================================================== */
+
+.requirement-empty{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:220px;
+  padding:30px;
+  color:#a0adb6 !important;
+  font-size:10px;
+  line-height:1.7;
+  text-align:center;
+}
+
+
+/* ==========================================================
+   TIP
+   ========================================================== */
+
+.requirement-tip{
+  margin-top:12px;
+  padding-top:11px;
+  border-top:1px solid #e8edf0;
+  color:#8b9aa4 !important;
+  font-size:9px;
+  line-height:1.6;
+}
+
+
+/* ==========================================================
+   MOBILE
+   ========================================================== */
+
+@media(max-width:900px){
+
+  .smart-requirement-builder{
+    padding:24px;
+  }
+
+  .smart-builder-grid{
+    grid-template-columns:1fr;
+  }
+
+}
+
+@media(max-width:600px){
+
+  .smart-requirement-builder{
+    margin:25px 0;
+    padding:18px;
+    border-radius:22px;
+  }
+
+  .smart-builder-heading h3{
+    font-size:23px;
+  }
+
+  .smart-finder-panel,
+  .requirement-list-panel{
+    padding:17px;
+  }
+
+  .smart-custom-row{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .smart-custom-row input:first-child{
+    grid-column:1 / -1;
+  }
+
+  .smart-custom-row button{
+    grid-column:1 / -1;
+  }
+
+}
